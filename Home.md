@@ -4,12 +4,12 @@ Here we will demonstrate the step-by-step analysis using diffraction patterns of
 
 The analysis consists of four main steps:
 
-1. [Initialization](https://github.com/tl578/EMC-for-SMX/wiki/Initialization)
-2. [Data Reduction](https://github.com/tl578/EMC-for-SMX/wiki/Data-reduction)
-3. [EMC reconstruction](https://github.com/tl578/EMC-for-SMX/wiki/EMC-reconstruction)
-4. [Resolution estimate](https://github.com/tl578/EMC-for-SMX/wiki/Resolution-estimation)
+1. [Initialization](https://github.com/ssrl-px/EMC-for-SMX/wiki/Initialization)
+2. [Data Reduction](https://github.com/ssrl-px/EMC-for-SMX/wiki/Data-reduction)
+3. [EMC reconstruction](https://github.com/ssrl-px/EMC-for-SMX/wiki/EMC-reconstruction)
+4. [Resolution estimation](https://github.com/ssrl-px/EMC-for-SMX/wiki/Resolution-estimation)
 
-For the test dataset, the data reduction step can be skipped for those who would like to try an EMC reconstruction immediately. This can be done by downloading the reduced data provided by us, which is described in [Skipping Data Reduction](https://github.com/tl578/EMC-for-SMX/wiki/Data-reduction#skipping-data-reduction)
+For the test dataset, the data reduction step can be skipped for those who would like to try an EMC reconstruction immediately. This can be done by downloading the reduced data provided by us, which is described in [Skipping Data Reduction](https://github.com/ssrl-px/EMC-for-SMX/wiki/Data-reduction#skipping-data-reduction)
 
 The workflow of the analysis is shown below:
 
