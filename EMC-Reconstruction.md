@@ -1,4 +1,3 @@
-# EMC Reconstruction
 With the reduced data, we can proceed with the EMC reconstruction, which consists of two parts:
 
 [Low-resolution EMC reconstruction](https://github.com/ssrl-px/EMC-for-SMX/wiki/EMC-reconstruction#low-resolution-emc-reconstruction)
