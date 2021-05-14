@@ -1,5 +1,3 @@
-# Data Reduction
-
 The data reduction step can be divided into the following processes:
 
 [Mapping detector pixels](https://github.com/ssrl-px/EMC-for-SMX/wiki/Data-reduction#mapping-detector-pixels)\
