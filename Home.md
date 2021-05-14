@@ -1,6 +1,6 @@
 Welcome to the SMC-for-SMX wiki!
 
-***
+*
 
 Here we will demonstrate the step-by-step analysis using diffraction patterns of hen egg white lysozyme microcrystals collected at the Advanced Photon Source. The dataset is graciously provided by the authors of [Martin-Garcia et al. (2017)](https://journals.iucr.org/m/issues/2017/04/00/it5011/index.html)
 
