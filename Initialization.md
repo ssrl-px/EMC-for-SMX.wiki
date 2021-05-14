@@ -1,5 +1,3 @@
-# Initialization
-
 Here we download the test dataset and the source code of the analysis package, and set up the environment for data processing.
 
 The data is deposited on the Coherent X-ray Imaging Data Bank (CXIDB) and can be downloaded from the website
