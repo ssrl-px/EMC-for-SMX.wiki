@@ -1,5 +1,3 @@
-# Resolution Estimation
-
 We estimate the resolution of the reconstruction by calculating the correlation coefficient, `CC∗`, whose value can be estimated from another correlation coefficient, `CC_1/2`, as pointed out by [Karplus & Diederichs (2012)](http://science.sciencemag.org/content/336/6084/1030.long). Moving to the directory, `cal-CC`, we execute the command
 
 ```
