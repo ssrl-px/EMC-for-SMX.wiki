@@ -2,14 +2,14 @@
 
 The data reduction step can be divided into the following processes:
 
-[Mapping detector pixels](https://github.com/tl578/EMC-for-SMX/wiki/Data-reduction#mapping-detector-pixels)\
-[Background estimation and peak finding](https://github.com/tl578/EMC-for-SMX/wiki/Data-reduction#background-estimation-and-peak-finding)\
-[Lattice parameter estimation](https://github.com/tl578/EMC-for-SMX/wiki/Data-reduction#lattice-parameter-estimation)\
-[Finding probable orientations](https://github.com/tl578/EMC-for-SMX/wiki/Data-reduction#finding-probable-orientations)\
-[Data conversion](https://github.com/tl578/EMC-for-SMX/wiki/Data-reduction#data-conversion)\
-[Expansion matrix calculation](https://github.com/tl578/EMC-for-SMX/wiki/Data-reduction#expansion-matrix-calculation)
+[Mapping detector pixels](https://github.com/ssrl-px/EMC-for-SMX/wiki/Data-reduction#mapping-detector-pixels)\
+[Background estimation and peak finding](https://github.com/ssrl-px/EMC-for-SMX/wiki/Data-reduction#background-estimation-and-peak-finding)\
+[Lattice parameter estimation](https://github.com/ssrl-px/EMC-for-SMX/wiki/Data-reduction#lattice-parameter-estimation)\
+[Finding probable orientations](https://github.com/ssrl-px/EMC-for-SMX/wiki/Data-reduction#finding-probable-orientations)\
+[Data conversion](https://github.com/ssrl-px/EMC-for-SMX/wiki/Data-reduction#data-conversion)\
+[Expansion matrix calculation](https://github.com/ssrl-px/EMC-for-SMX/wiki/Data-reduction#expansion-matrix-calculation)
 
-Here we generate the necessary files for the EMC reconstruction. For the test dataset, this step can be skipped by directly using the reduced data provided by us, which will be described in [Skipping data reduction](https://github.com/tl578/EMC-for-SMX/wiki/Data-reduction#skipping-data-reduction).
+Here we generate the necessary files for the EMC reconstruction. For the test dataset, this step can be skipped by directly using the reduced data provided by us, which will be described in [Skipping data reduction](https://github.com/ssrl-px/EMC-for-SMX/wiki/Data-reduction#skipping-data-reduction).
 
 ## Mapping detector pixels
 
@@ -120,7 +120,7 @@ to plot the histograms of the inter-peak distances and the spatial frequency mag
 python plot-2d-powder.py
 ```
 
-we plot the 2D pseudo-powder pattern to check if the original estimates of the parameters `(cx, cy)`, the beam incidence point on the detector, and `(sx, sy, sz)`, the beam incidence direction, are reasonable. The whole data processing from [Mapping detector pixels](https://github.com/tl578/EMC-for-SMX/wiki/Data-reduction#mapping-detector-pixels) to here should be rerun if these parameters have to be changed. The values of the estimated lattice parameters are stored as a 3×3 matrix
+we plot the 2D pseudo-powder pattern to check if the original estimates of the parameters `(cx, cy)`, the beam incidence point on the detector, and `(sx, sy, sz)`, the beam incidence direction, are reasonable. The whole data processing from [Mapping detector pixels](https://github.com/ssrl-px/EMC-for-SMX/wiki/Data-reduction#mapping-detector-pixels) to here should be rerun if these parameters have to be changed. The values of the estimated lattice parameters are stored as a 3×3 matrix
 
 ```
 u[0] v[0] w[0]
@@ -171,7 +171,7 @@ mpi_bgfile = [reduced-data-dir]/Data/mpi-bg_model.bin
 mpi_datafile = [reduced-data-dir]/Data/mpi-datafile.bin
 ```
 
-Here `nproc` is the number of processors that will be used for the EMC reconstruction, and `[reduced-data-dir]` is the directory we used in [Initialization](https://github.com/tl578/EMC-for-SMX/wiki/Initialization). The files `mpi_bgfile` and `mpi_datafile` store the background estimates and photon counts of the data frames that will be input to the EMC algorithm, respectively. In order to reduce the time spent on reading data, the photon counts are stored as short integers. The frames with more than max_num_peak identified peaks or no probable orientations found in [Finding probable orientations](https://github.com/tl578/EMC-for-SMX/wiki/Data-reduction#finding-probable-orientations) will be excluded.
+Here `nproc` is the number of processors that will be used for the EMC reconstruction, and `[reduced-data-dir]` is the directory we used in [Initialization](https://github.com/ssrl-px/EMC-for-SMX/wiki/Initialization). The files `mpi_bgfile` and `mpi_datafile` store the background estimates and photon counts of the data frames that will be input to the EMC algorithm, respectively. In order to reduce the time spent on reading data, the photon counts are stored as short integers. The frames with more than max_num_peak identified peaks or no probable orientations found in [Finding probable orientations](https://github.com/ssrl-px/EMC-for-SMX/wiki/Data-reduction#finding-probable-orientations) will be excluded.
 
 We generate `mpi_bgfile` and other auxiliary files by executing the commands
 
